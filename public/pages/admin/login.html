@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ABITM Admin | Login</title>
+  <link rel="stylesheet" href="/css/base.css"/>
+  <link rel="stylesheet" href="/css/admin.css"/>
+</head>
+<body>
+<header class="topbar"><div class="container brand">ABITM Admin Console</div></header>
+<main class="page container">
+  <section class="card" style="max-width:500px;margin:auto;">
+    <h1 class="page-title">Administrator Sign In</h1>
+    <form id="adminLoginForm" class="grid">
+      <div><label for="email">Email</label><input id="email" type="email" required/></div>
+      <div><label for="password">Password</label><input id="password" type="password" required minlength="8"/></div>
+      <button type="submit">Sign In</button>
+    </form>
+  </section>
+</main>
+<script src="/js/api.js"></script>
+<script src="/js/admin.js"></script>
+</body>
+</html>

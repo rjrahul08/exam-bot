@@ -1,0 +1,77 @@
+:root {
+  --abitm-navy: #0f2b46;
+  --abitm-steel: #355e83;
+  --abitm-light: #f5f8fc;
+  --abitm-white: #ffffff;
+  --abitm-accent: #b58b2a;
+  --abitm-border: #d4dfeb;
+  --text-main: #14263a;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  color: var(--text-main);
+  background: linear-gradient(160deg, #eef3f9, #f8fbff);
+}
+a { color: inherit; text-decoration: none; }
+.container { width: min(1100px, 92vw); margin: 0 auto; }
+.topbar {
+  background: var(--abitm-navy);
+  color: var(--abitm-white);
+  padding: 1rem 0;
+  box-shadow: 0 4px 16px rgba(15, 43, 70, 0.2);
+}
+.brand { font-weight: 700; letter-spacing: .03em; }
+.page { padding: 2rem 0 3rem; }
+.card {
+  background: var(--abitm-white);
+  border: 1px solid var(--abitm-border);
+  border-radius: 14px;
+  box-shadow: 0 10px 28px rgba(24, 54, 89, 0.08);
+  padding: 1.25rem;
+}
+.grid { display: grid; gap: 1rem; }
+.grid.two { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+label { font-weight: 600; margin-bottom: .35rem; display: block; }
+input, textarea, select, button {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--abitm-border);
+  padding: .75rem;
+  font: inherit;
+}
+button {
+  background: var(--abitm-steel);
+  color: var(--abitm-white);
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+button.secondary { background: #6d7e92; }
+button:disabled { opacity: .55; cursor: not-allowed; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { border-bottom: 1px solid var(--abitm-border); padding: .65rem; text-align: left; }
+.table th { color: var(--abitm-navy); }
+.badge { display: inline-block; padding: .25rem .55rem; border-radius: 999px; font-size: .85rem; }
+.badge.success { background: #e4f3e8; color: #1d6b31; }
+.badge.error { background: #fde8e8; color: #8f2424; }
+.hero-visual {
+  height: 180px;
+  border-radius: 14px;
+  position: relative;
+  background: radial-gradient(circle at 20% 20%, #53799d 2%, #0f2b46 55%, #0b1d2f 100%);
+  overflow: hidden;
+}
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(1px);
+  opacity: .8;
+}
+.orb.one { width: 140px; height: 140px; right: 8%; top: 20%; background: rgba(181, 139, 42, .45); }
+.orb.two { width: 110px; height: 110px; left: 10%; bottom: 10%; background: rgba(122, 166, 210, .45); }
+@media (max-width: 700px) {
+  .table { font-size: .9rem; }
+}
