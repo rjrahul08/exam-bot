@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ABITM | Select Subject</title>
+  <link rel="stylesheet" href="/css/base.css"/>
+  <link rel="stylesheet" href="/css/student.css"/>
+</head>
+<body>
+<header class="topbar"><div class="container brand">ABITM Examination Portal</div></header>
+<main class="page container">
+  <section class="card">
+    <h1 class="page-title">Subject Configuration</h1>
+    <form id="examStartForm" class="grid two">
+      <div><label for="subjectId">Subject</label><select id="subjectId" required></select></div>
+      <div><label for="totalQuestions">Total Questions</label><input id="totalQuestions" type="number" value="10" min="1" max="100" required></div>
+      <div style="grid-column:1/-1;"><button type="submit">Generate Exam</button></div>
+    </form>
+  </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/student.js"></script>
+<script src="/js/animations.js"></script>
+</body>
+</html>
